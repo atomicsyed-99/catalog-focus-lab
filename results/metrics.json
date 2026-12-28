@@ -1,0 +1,68 @@
+{
+  "seeds": {
+    "validation": 117,
+    "test": 219,
+    "stress": 337
+  },
+  "counts": {
+    "validation": 80,
+    "test": 120,
+    "stress": 120
+  },
+  "methods": {
+    "raw_laplacian": {
+      "threshold": 0.029991348692440988,
+      "validation": {
+        "accuracy": 1.0,
+        "sharp_accepted": 40,
+        "blur_rejected": 40,
+        "blur_accepted": 0,
+        "sharp_rejected": 0,
+        "blur_recall": 1.0
+      },
+      "test": {
+        "accuracy": 1.0,
+        "sharp_accepted": 60,
+        "blur_rejected": 60,
+        "blur_accepted": 0,
+        "sharp_rejected": 0,
+        "blur_recall": 1.0
+      },
+      "stress": {
+        "accuracy": 0.8666666666666667,
+        "sharp_accepted": 58,
+        "blur_rejected": 46,
+        "blur_accepted": 14,
+        "sharp_rejected": 2,
+        "blur_recall": 0.7666666666666667
+      }
+    },
+    "normalized": {
+      "threshold": 0.019577685434060053,
+      "validation": {
+        "accuracy": 1.0,
+        "sharp_accepted": 40,
+        "blur_rejected": 40,
+        "blur_accepted": 0,
+        "sharp_rejected": 0,
+        "blur_recall": 1.0
+      },
+      "test": {
+        "accuracy": 1.0,
+        "sharp_accepted": 60,
+        "blur_rejected": 60,
+        "blur_accepted": 0,
+        "sharp_rejected": 0,
+        "blur_recall": 1.0
+      },
+      "stress": {
+        "accuracy": 0.85,
+        "sharp_accepted": 60,
+        "blur_rejected": 42,
+        "blur_accepted": 18,
+        "sharp_rejected": 0,
+        "blur_recall": 0.7
+      }
+    }
+  }
+}
